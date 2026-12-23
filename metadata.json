@@ -1,0 +1,6 @@
+{
+  "name": "Vibes",
+  "description": "Mobile Android app for vibes.ai featuring the live AI video creator workspace, media upload & fullscreen playback, AI prompt builder, curated remix presets, and saved prompts & bookmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

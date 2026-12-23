@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Vibes</string>
+    <string name="nav_explore">vibes.ai</string>
+    <string name="nav_builder">Prompt Lab</string>
+    <string name="nav_presets">Presets</string>
+    <string name="nav_saved">Saved</string>
+
+    <string name="cd_vibes_logo">Vibes AI emblem</string>
+    <string name="cd_secure_connection">Secure HTTPS connection</string>
+    <string name="cd_bookmark_add">Save bookmark</string>
+    <string name="cd_bookmark_remove">Remove bookmark</string>
+    <string name="cd_share_page">Share page</string>
+    <string name="cd_refresh_page">Refresh page</string>
+    <string name="cd_more_options">More browser options</string>
+    <string name="cd_nav_back">Navigate back</string>
+    <string name="cd_nav_forward">Navigate forward</string>
+    <string name="cd_nav_home">Go to vibes.ai home</string>
+    <string name="cd_open_external">Open in external browser</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_exit_fullscreen">Exit fullscreen video</string>
+
+    <string name="action_desktop_mode">Desktop console</string>
+    <string name="action_mobile_mode">Mobile view</string>
+    <string name="action_open_external">Open in browser</string>
+    <string name="action_copy_link">Copy link</string>
+    <string name="action_retry">Retry connection</string>
+    <string name="action_open_builder">Open Prompt Lab</string>
+
+    <string name="offline_title">Unable to reach vibes.ai</string>
+    <string name="offline_subtitle">Check your internet connection or try reloading. You can still craft prompts and remix ideas in Prompt Lab.</string>
+
+    <string name="builder_hero_title">Vibes AI Prompt Lab</string>
+    <string name="builder_hero_subtitle">Craft cinematic prompts, camera moves, and visual ingredients for vibes.ai, then copy and launch in one tap.</string>
+    <string name="builder_open_site">Launch vibes.ai</string>
+    <string name="builder_copy_and_open">Copy Prompt &amp; Open vibes.ai</string>
+    <string name="builder_save_prompt">Save Prompt</string>
+
+    <string name="presets_search_hint">Search AI video styles &amp; remix ideas…</string>
+    <string name="presets_empty">No matching vibe presets found.</string>
+
+    <string name="saved_prompts_title">Saved Prompts</string>
+    <string name="saved_prompts_empty">Build a prompt in Prompt Lab and tap Save Prompt to keep it here.</string>
+    <string name="saved_bookmarks_title">Bookmarked Pages</string>
+    <string name="saved_bookmarks_empty">Tap the star icon while browsing vibes.ai to save pages here.</string>
+    <string name="saved_history_title">Recent Activity</string>
+    <string name="saved_history_empty">Pages you visit on vibes.ai will appear here.</string>
+    <string name="saved_clear_history">Clear</string>
+    <string name="settings_title">App Preferences</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="settings_desktop">Desktop Creator Console Mode</string>
+    <string name="settings_desktop_desc">Use desktop browser mode so vibes.ai loads the full web creator workspace</string>
+
+    <string name="msg_bookmark_saved">Page saved to Bookmarks</string>
+    <string name="msg_bookmark_removed">Removed from Bookmarks</string>
+    <string name="msg_prompt_saved">Prompt saved to Library</string>
+    <string name="msg_prompt_copied">Prompt copied — paste into vibes.ai</string>
+    <string name="msg_link_copied">Link copied to clipboard</string>
+    <string name="msg_download_started">Downloading media…</string>
+    <string name="msg_no_external_app">No app available to open this link</string>
+</resources>
